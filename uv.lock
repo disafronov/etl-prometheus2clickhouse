@@ -543,11 +543,11 @@ wheels = [
 
 [[package]]
 name = "logging-objects-with-schema"
-version = "1.0.6"
+version = "1.0.7"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/98/36/7c9e3cd674ef00f55ef4a29992628c3240082224d4ca10e3277bd0308e72/logging_objects_with_schema-1.0.6.tar.gz", hash = "sha256:ec045649cb1d7d72fd96edb3b7410b4d3d39f40c0d39330c0338a6c0160a15be", size = 28272, upload-time = "2026-11-03T11:09:39.41Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bf/23/b90b8e10ed5264480ef818eccff3cc7701784886e3e6516fdc39f69323f6/logging_objects_with_schema-1.0.7.tar.gz", hash = "sha256:d173d8d02b12ac10bbe391fca0c81c194667257cc9ba5006cf74c3b97e5c7c5e", size = 28284, upload-time = "2026-12-08T07:47:57.222Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/dc/08/c543855607a20070f4c02bc9c869b5575a11a68c01dbd86968db6b0f8f49/logging_objects_with_schema-1.0.6-py3-none-any.whl", hash = "sha256:07b4a64ff9ed3c5f6221f2822308d8bac443f2d40f7900e5d34ec0d086873d46", size = 27580, upload-time = "2026-11-03T11:09:37.849Z" },
+    { url = "https://files.pythonhosted.org/packages/40/dc/8685682d03ac4cc1b62e67d43673eb41089149a09a7cf6334b1e079f7adc/logging_objects_with_schema-1.0.7-py3-none-any.whl", hash = "sha256:52e553d81d842bdacd4d549d9b28a3d245b914e0ed8054de5acbb37dde06f73c", size = 27580, upload-time = "2026-12-08T07:47:56.121Z" },
 ]
 
 [[package]]
