@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:0.13.16 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.17 AS uv
 
 FROM ubuntu:noble-20261110 AS base
 
