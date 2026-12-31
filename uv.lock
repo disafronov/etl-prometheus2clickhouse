@@ -271,7 +271,7 @@ wheels = [
 
 [[package]]
 name = "etl-prometheus2clickhouse"
-version = "5.1.14"
+version = "5.1.15"
 source = { virtual = "." }
 dependencies = [
     { name = "clickhouse-connect" },
